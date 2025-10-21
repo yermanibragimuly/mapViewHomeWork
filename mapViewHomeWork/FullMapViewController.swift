@@ -17,8 +17,8 @@ class FullMapViewController: UIViewController, MKMapViewDelegate {
     
     private let mapView = MKMapView()
     
-    private let appleCoordinate = CLLocationCoordinate2D(latitude: 37.3349, longitude: -122.0090)
-    
+    private let appleCoordinate = CLLocationCoordinate2D(latitude: 37.33182, longitude: -122.03118)
+
     override func viewDidLoad() {
         super.viewDidLoad()
         title = "Маршрут пешком"
