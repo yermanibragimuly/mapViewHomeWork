@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EF13F828088D04C54B1C9FC2 /* Pods_mapViewHomeWork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B8B5E64EB0D15EE4510D05C /* Pods_mapViewHomeWork.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		0B8B5E64EB0D15EE4510D05C /* Pods_mapViewHomeWork.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_mapViewHomeWork.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		21A9A4F26AA37EC530EB7D24 /* Pods-mapViewHomeWork.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-mapViewHomeWork.release.xcconfig"; path = "Target Support Files/Pods-mapViewHomeWork/Pods-mapViewHomeWork.release.xcconfig"; sourceTree = "<group>"; };
 		2D54A9552E9D2C9F00BBB6B7 /* mapViewHomeWork.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mapViewHomeWork.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEA97F73B9F348A888296A18 /* Pods-mapViewHomeWork.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-mapViewHomeWork.debug.xcconfig"; path = "Target Support Files/Pods-mapViewHomeWork/Pods-mapViewHomeWork.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -36,6 +43,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EF13F828088D04C54B1C9FC2 /* Pods_mapViewHomeWork.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -47,6 +55,8 @@
 			children = (
 				2D54A9572E9D2C9F00BBB6B7 /* mapViewHomeWork */,
 				2D54A9562E9D2C9F00BBB6B7 /* Products */,
+				E723B821C0BC19A84715170D /* Pods */,
+				ED171C034C594DAB188365C7 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +68,23 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		E723B821C0BC19A84715170D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				FEA97F73B9F348A888296A18 /* Pods-mapViewHomeWork.debug.xcconfig */,
+				21A9A4F26AA37EC530EB7D24 /* Pods-mapViewHomeWork.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		ED171C034C594DAB188365C7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0B8B5E64EB0D15EE4510D05C /* Pods_mapViewHomeWork.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,9 +92,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2D54A9682E9D2CA000BBB6B7 /* Build configuration list for PBXNativeTarget "mapViewHomeWork" */;
 			buildPhases = (
+				1AF7F552B68B21420846412E /* [CP] Check Pods Manifest.lock */,
 				2D54A9512E9D2C9F00BBB6B7 /* Sources */,
 				2D54A9522E9D2C9F00BBB6B7 /* Frameworks */,
 				2D54A9532E9D2C9F00BBB6B7 /* Resources */,
+				9F06AC196C1435FB24C9A705 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -77,8 +106,6 @@
 				2D54A9572E9D2C9F00BBB6B7 /* mapViewHomeWork */,
 			);
 			name = mapViewHomeWork;
-			packageProductDependencies = (
-			);
 			productName = mapViewHomeWork;
 			productReference = 2D54A9552E9D2C9F00BBB6B7 /* mapViewHomeWork.app */;
 			productType = "com.apple.product-type.application";
@@ -127,6 +154,52 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		1AF7F552B68B21420846412E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-mapViewHomeWork-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9F06AC196C1435FB24C9A705 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-mapViewHomeWork/Pods-mapViewHomeWork-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-mapViewHomeWork/Pods-mapViewHomeWork-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-mapViewHomeWork/Pods-mapViewHomeWork-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		2D54A9512E9D2C9F00BBB6B7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -140,17 +213,18 @@
 /* Begin XCBuildConfiguration section */
 		2D54A9692E9D2CA000BBB6B7 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FEA97F73B9F348A888296A18 /* Pods-mapViewHomeWork.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 33T7246N85;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = mapViewHomeWork/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -172,17 +246,18 @@
 		};
 		2D54A96A2E9D2CA000BBB6B7 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 21A9A4F26AA37EC530EB7D24 /* Pods-mapViewHomeWork.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 33T7246N85;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = mapViewHomeWork/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
